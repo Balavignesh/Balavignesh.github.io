@@ -82,7 +82,7 @@ p{margin:0 0 1em;max-width:68ch}a{color:inherit}
       <div><dt>About 20</dt><dd>ServiceNow plugin upgrades run</dd></div>
     </dl>
     <ul class="facts">
-      <li><b>18+ years</b> in enterprise software</li>
+      <li><b><span id="yrsNum">18</span>+ years</b> in enterprise software</li>
       <li><b>8.5 years</b> at JPMorgan Chase</li>
       <li><b>6 ServiceNow</b> certifications</li>
       <li><b>MS Computer Science</b>, Data Analytics &amp; ML</li>
@@ -123,7 +123,7 @@ p{margin:0 0 1em;max-width:68ch}a{color:inherit}
 </style>
 <section class="band pipe" aria-labelledby="pipe-h">
   <div class="wrap">
-    <h2 id="pipe-h">Eighteen years, one direction</h2>
+    <h2 id="pipe-h"><span id="yrsWord">Eighteen</span> years, one direction</h2>
     <p class="lede">Each stage made the next one possible: from front-end work on a logistics product, to leading platform migrations at JPMorgan Chase, to ServiceNow ITOM and AI at U.S. Bank.</p>
     <ol class="stream">
       <li><div class="node">2008</div><h3>IBS Software</h3><p class="yrs">2008 – 2010</p><p>Lead front-end developer on a logistics platform for Shell, Chevron and ExxonMobil.</p></li>
@@ -334,12 +334,20 @@ p{margin:0 0 1em;max-width:68ch}a{color:inherit}
       <a href="https://www.linkedin.com/in/balavigneshb"><b>LinkedIn</b><span>linkedin.com/in/balavigneshb</span></a>
       <a href="https://github.com/balavignesh"><b>GitHub</b><span>github.com/balavignesh</span></a>
     </div>
-    <p class="foot">© 2026 Bala Vignesh B · Columbus, Ohio</p>
+    <p class="foot">© <span id="yr">2026</span> Bala Vignesh B · Columbus, Ohio</p>
   </div>
 </section>
 
 <script>
 {
+  // Years of experience since July 2008, and the footer year, update themselves.
+  const now=new Date(),yrs=Math.floor(((now.getFullYear()-2008)*12+now.getMonth()-6)/12);
+  const words=["Eighteen","Nineteen","Twenty","Twenty-one","Twenty-two","Twenty-three","Twenty-four","Twenty-five","Twenty-six","Twenty-seven","Twenty-eight","Twenty-nine","Thirty"];
+  if(yrs>18){
+    document.getElementById("yrsNum").textContent=yrs;
+    document.getElementById("yrsWord").textContent=words[yrs-18]||yrs;
+  }
+  if(now.getFullYear()>2026)document.getElementById("yr").textContent=now.getFullYear();
   const groups=[
     {t:"ServiceNow ITOM",c:"ai",s:["Discovery","Service Mapping","CMDB and CSDM","Service Graph Connectors","ITAM","Flow Designer","IntegrationHub ETL"]},
     {t:"AI",s:["CMDB MCP Server","CMDB AI agents","Now Assist","GitHub Copilot","Claude Code","Python and FastAPI"]},
