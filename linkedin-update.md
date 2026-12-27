@@ -16,7 +16,7 @@ I keep a bank's ServiceNow CMDB accurate and its operations platform stable, and
 Some results from my current role:
 • Cut stale CMDB records by over 99.9%
 • Removed over a million invalid and duplicate CI relationships
-• Planned and ran about 20 dependency-sensitive plugin upgrades
+• No failed changes in the first half of 2026
 
 On the AI side, I evaluated ServiceNow's CMDB MCP Server, focusing on making sure every AI request still respects the person's own permissions. I also tested the CMDB Health Metrics Manager AI agent, found health scores that didn't match CMDB Workspace, and escalated them to ServiceNow instead of trusting the output.
 
@@ -33,7 +33,7 @@ I'm happy to talk about ServiceNow ITOM, CMDB data quality and using AI safely w
 • Improved CMDB data quality: a Flow Designer flow that cut stale CIs by over 99.9%, weekly jobs that removed over a million invalid and duplicate CI relationships, and lifecycle-based CI retirement.
 • Evaluated the CMDB MCP Server and CMDB AI agents for secure, accurate use.
 • Stabilized Discovery and Service Mapping: took a vendor-introduced defect through ServiceNow's escalation path to root cause and validated fix, and cut noisy incidents through event correlation and cluster upgrades.
-• Planned and ran about 20 plugin upgrades and major-release conflict resolution.
+• Planned and ran multiple plugin upgrades and major-release conflict resolution.
 • Helped move ServiceNow Discovery to Azure, owning cloud controls, audit evidence and MID Server runbooks.
 • Mentor five engineers and covered release leadership for 3–4 releases in 2026.
 ```
