@@ -16,7 +16,7 @@ I keep a bank's ServiceNow CMDB accurate and its operations platform stable, and
 Some results from my current role:
 • Cut stale CMDB records by over 99.9%
 • Removed over a million invalid and duplicate CI relationships
-• No failed changes in the first half of 2026
+• No failed changes since April 2025
 
 On the AI side, I evaluated ServiceNow's CMDB MCP Server, focusing on making sure every AI request still respects the person's own permissions. I also tested the CMDB Health Metrics Manager AI agent, found health scores that didn't match CMDB Workspace, and escalated them to ServiceNow instead of trusting the output.
 
