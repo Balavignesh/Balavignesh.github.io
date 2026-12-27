@@ -151,7 +151,9 @@ p{margin:0 0 1em;max-width:68ch}a{color:inherit}
 <style>
 .cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}.cases .case:first-child,.cases .case.wide{grid-column:1/-1}
 .case{background:var(--card);border-radius:18px;padding:26px 26px 22px;display:flex;flex-direction:column}
-.case .shot{width:160px;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--rule);margin-bottom:14px}
+.case .chead{display:flex;align-items:center;gap:14px;margin-bottom:10px}.case .chead .where{margin-bottom:4px}.case .chead h3{margin:0}
+.case .shot{flex:none;width:112px;height:auto;border-radius:8px;border:1px solid var(--rule)}
+@media(max-width:420px){.case .shot{width:88px}}
 .case .where{font-size:14px;font-weight:600;color:var(--soft);margin:0 0 8px}
 .case h3{margin-bottom:10px}
 .case p{font-size:16px}
@@ -186,25 +188,28 @@ p{margin:0 0 1em;max-width:68ch}a{color:inherit}
         <dl><dt>Stack</dt><dd>React, Backstage, Python, FastAPI</dd><dt>AI</dt><dd>GitHub Copilot and ChatGPT</dd></dl>
       </article>
       <article class="case">
-        <img class="shot" src="shots/app.webp" width="960" height="540" loading="lazy" alt="Home screen of the Columbus Badminton app, with a sample league standings table">
-        <p class="where">Side project · Live in production</p>
-        <h3>Columbus Badminton scoring app</h3>
+        <div class="chead">
+          <img class="shot" src="shots/app.webp" width="960" height="540" loading="lazy" alt="Home screen of the Columbus Badminton app, with a sample league standings table">
+          <div><p class="where">Side project · Live in production</p><h3>Columbus Badminton scoring app</h3></div>
+        </div>
         <p>A web app that runs our local badminton community's competitions: ladder leagues, King of the Court, player ratings and live results, plus tournament registration for the yearly JumpSmash event. I built and maintain it with AI coding agents.</p>
         <dl><dt>Stack</dt><dd>Web app on Cloudflare</dd><dt>AI</dt><dd>Agentic coding with Claude Code</dd></dl>
         <a class="link" href="https://app.columbusbadminton.com">Open app.columbusbadminton.com</a>
       </article>
       <article class="case">
-        <img class="shot" src="shots/site.webp" width="960" height="540" loading="lazy" alt="Home page of columbusbadminton.com">
-        <p class="where">Side project · Community website</p>
-        <h3>columbusbadminton.com</h3>
+        <div class="chead">
+          <img class="shot" src="shots/site.webp" width="960" height="540" loading="lazy" alt="Home page of columbusbadminton.com">
+          <div><p class="where">Side project · Community website</p><h3>columbusbadminton.com</h3></div>
+        </div>
         <p>The home page for badminton in Columbus: where to play across city, Dublin, Worthington and OSU venues, current hours, and tournaments. Redesigned and moved to Cloudflare with AI-assisted design and coding.</p>
         <dl><dt>Stack</dt><dd>Static site on Cloudflare Pages</dd><dt>AI</dt><dd>Claude for design and code</dd></dl>
         <a class="link" href="https://www.columbusbadminton.com">Open columbusbadminton.com</a>
       </article>
       <article class="case wide">
-        <img class="shot" src="shots/games.webp" width="960" height="540" loading="lazy" alt="Choco Hunt title screen with four characters in a candy town">
-        <p class="where">Side project · Browser games</p>
-        <h3>Mini games for family and friends</h3>
+        <div class="chead">
+          <img class="shot" src="shots/games.webp" width="960" height="540" loading="lazy" alt="Choco Hunt title screen with four characters in a candy town">
+          <div><p class="where">Side project · Browser games</p><h3>Mini games for family and friends</h3></div>
+        </div>
         <p>Small games that open in the browser: Choco Hunt, a 3D treasure hunt, the card games Lakdi and Thoda, and Gappi, a two-truths-and-a-lie party game, plus score cards for playing with real cards. Built with AI coding agents, and most are still in playtest.</p>
         <dl><dt>Stack</dt><dd>TypeScript, Vite and Three.js on Cloudflare</dd><dt>AI</dt><dd>Agentic coding with Claude Code</dd></dl>
         <a class="link" href="https://games.balavignesh.com">Open games.balavignesh.com</a>
